@@ -1,0 +1,145 @@
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body{
+    padding-top: 70px; 
+    font-family: Arial, sans-serif;
+    color: #222;
+    margin: 0;
+    line-height: 1.6;
+    background-image: linear-gradient(rgba(255, 255, 255, 0.5), rgba(255, 255, 255, 0.5)), url("Mi primera pagina web/imagenes/marmol.jpg");
+    background-size: cover;
+    background-attachment: fixed;
+    font-size: 18px;
+}
+
+.foto-perfil {
+    max-width: 280px;
+    height: auto;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 6px solid white;
+    display: block;
+    margin: 15px auto;
+    box-shadow: 0 0 15px rgba(25, 135, 84, 0.4);
+}
+
+.tarjeta-verde {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 2px solid #198754 !important;
+}
+
+.tarjeta-verde:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(25, 135, 84, 0.3);
+}
+
+.card {
+    background-color: rgba(255, 255, 255, 0.96);
+    border-radius: 15px;
+}
+
+.form-control:focus, .form-select:focus {
+    border-color: #2e7d32 !important;
+    box-shadow: 0 0 8px rgba(46, 125, 50, 0.5) !important;
+    background-color: #fafafa;
+}
+
+section {
+    scroll-margin-top: 90px;
+}
+
+.nav-link:hover {
+    color: #c5e1a5 !important;
+}
+
+.btn {
+    border-radius: 25px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+.icono-programa {
+    object-fit: contain;
+}
+
+footer {
+    font-size: 14px;
+    box-shadow: 0 -4px 10px rgba(0,0,0,0.1);
+    background-color: #198754 !important;
+}
+
+.navbar-brand {
+    letter-spacing: 1px;
+}
+
+.nav-link {
+    transition: color 0.3s ease;
+}
+
+.imagen-carrusel {
+    height: 420px;
+    object-fit: cover;
+}
+
+.fondo-caption {
+    background: rgba(0,0,0,0.55);
+    border-radius: 15px;
+    padding: 15px;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+input, textarea {
+    width: 100%;
+}
+
+.contenedor-adaptable {
+    width: 90%;
+    margin: auto;
+}
+
+.servicios-flex {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.grid-adaptable {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+@media screen and (max-width: 768px) {
+    .imagen-carrusel {
+        height: 260px;
+    }
+    .tarjeta-verde {
+        width: 100%;
+        margin-bottom: 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    h1 {
+        font-size: 28px !important;
+    }
+    .ocultar-movil {
+        display: none !important;
+    }
+}
